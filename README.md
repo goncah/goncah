@@ -2,7 +2,7 @@
     <h2>🛈 About Me</h2>
     <p>I'm a Software Engineer, specializing in distributed systems and real-time stream processing. <br>
     I hold a Bachelor's degree in Computer Science and am currently pursuing a Master's degree in Computer Science and Web Technology, both at <a target="_blank" href="https://uab.pt">Universidade Aberta</a>.</p>
-    <p>Outside of work, I'm a ham radio operator under the callsign <a target="_blank" href="https://www.qrz.com/db/CS7BUW">CS7BUW</a>, with a General (Class 2) license. I was first licensed in July 2025 as CR7BUW. <br>
+    <p>Outside of work, I'm a ham radio operator under the callsign <a target="_blank" href="https://www.qrz.com/db/CT7BUW">CT7BUW</a>, with an Extra (Class 1) license. I was first licensed in July 2025 as CR7BUW and in November 2026 as CS7BUW. <br>
     I also enjoy 3D printing, mainly for ham radio.</p>
 </div>
 
