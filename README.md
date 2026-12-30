@@ -2,8 +2,10 @@
     <h2>🛈 About Me</h2>
     <p>I'm a Software Engineer, specializing in distributed systems and real-time stream processing. <br>
     I hold a Bachelor's degree in Computer Science and am currently pursuing a Master's degree in Computer Science and Web Technology, both at <a target="_blank" href="https://uab.pt">Universidade Aberta</a>.</p>
-    <p>Outside of work, I'm a ham radio operator under the callsign <a target="_blank" href="https://www.qrz.com/db/CT7BUW">CT7BUW</a>, with an Extra (Class 1) license. I was first licensed in July 2025 as CR7BUW and in November 2026 as CS7BUW. <br>
-    I also enjoy 3D printing, mainly for ham radio.</p>
+    <p>Outside of work, I'm a ham radio operator under the callsign <a target="_blank" href="https://www.qrz.com/db/CT7BUW">CT7BUW</a>, with an Extra (Class 1) license since 28 December 2026. I was first licensed in July 2025 as CR7BUW, then became CS7BUW in November 2026.</p>
+    <p>I also enjoy electronics and 3D printing, mainly for ham radio. My open projects so far: <br>
+    📻 <a target="_blank" href="https://github.com/goncah/crystal_radio">Crystal Radio</a>: a 3D-printed AM radio that needs no battery. Even the tuning capacitor, the earphone and the screws are printed. <br>
+    📡 <a target="_blank" href="https://github.com/goncah/nanovna_fv2_case">NanoVNA-F V2 Field Case</a>: a sturdy 3D-printed case with two handles and UHF sockets that keep cable strain off the antenna analyzer.</p>
 </div>
 
 <div align="center">
@@ -18,8 +20,8 @@
   <a target="_blank" href="mailto:hfdsgoncalves@gmail.com">
     <img src="https://img.shields.io/badge/email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=red" alt="E-mail"/>
   </a>
-  <a target="_blank" href="https://www.qrz.com/db/CS7BUW">
-    <img src="https://img.shields.io/badge/QRZ-CS7BUW-1F4E79?style=for-the-badge" alt="QRZ: CS7BUW"/>
+  <a target="_blank" href="https://www.qrz.com/db/CT7BUW">
+    <img src="https://img.shields.io/badge/QRZ-CT7BUW-1F4E79?style=for-the-badge" alt="QRZ: CT7BUW"/>
   </a>
 </div>
 
