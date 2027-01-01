@@ -23,6 +23,11 @@
                 🪧 <a target="_blank" href="https://github.com/goncah/callsign"><b>Callsign Desk Sign</b></a><br>
                 A 3D-printed desk sign with your callsign in large letters and in Morse code. Change one word and the whole sign follows.
             </td>
+            <td width="50%" align="center" valign="top">
+                <a target="_blank" href="https://github.com/goncah/cm108_CT-167_case"><img src="images/cm108_ct167_case.jpg" width="360" alt="Small printed black case engraved CT7BUW and CM108 / CT-167, with two screws and a cable coming out of one end"></a><br>
+                🔌 <a target="_blank" href="https://github.com/goncah/cm108_CT-167_case"><b>CM108 and CT-167 Case</b></a><br>
+                A small 3D-printed case that joins a CM108 Radio Widget to a Yaesu CT-167 data cable: sound and PTT over USB for packet, APRS and more.
+            </td>
         </tr>
     </table>
 </div>
