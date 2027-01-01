@@ -3,9 +3,28 @@
     <p>I'm a Software Engineer, specializing in distributed systems and real-time stream processing. <br>
     I hold a Bachelor's degree in Computer Science and am currently pursuing a Master's degree in Computer Science and Web Technology, both at <a target="_blank" href="https://uab.pt">Universidade Aberta</a>.</p>
     <p>Outside of work, I'm a ham radio operator under the callsign <a target="_blank" href="https://www.qrz.com/db/CT7BUW">CT7BUW</a>, with an Extra (Class 1) license since 28 December 2026. I was first licensed in July 2025 as CR7BUW, then became CS7BUW in November 2026.</p>
-    <p>I also enjoy electronics and 3D printing, mainly for ham radio. My open projects so far: <br>
-    📻 <a target="_blank" href="https://github.com/goncah/crystal_radio">Crystal Radio</a>: a 3D-printed AM radio that needs no battery. Even the tuning capacitor, the earphone and the screws are printed. <br>
-    📡 <a target="_blank" href="https://github.com/goncah/nanovna_fv2_case">NanoVNA-F V2 Field Case</a>: a sturdy 3D-printed case with two handles and UHF sockets that keep cable strain off the antenna analyzer.</p>
+    <p>I also enjoy electronics and 3D printing, mainly for ham radio. My open projects so far:</p>
+    <table>
+        <tr>
+            <td width="50%" align="center" valign="top">
+                <a target="_blank" href="https://github.com/goncah/crystal_radio"><img src="images/crystal_radio.jpg" width="360" alt="Printed brown radio with a round grille and a tuning knob with a dial from 0 to 10"></a><br>
+                📻 <a target="_blank" href="https://github.com/goncah/crystal_radio"><b>Crystal Radio</b></a><br>
+                A 3D-printed AM radio that needs no battery. Even the tuning capacitor, the earphone and the screws are printed.
+            </td>
+            <td width="50%" align="center" valign="top">
+                <a target="_blank" href="https://github.com/goncah/nanovna_fv2_case"><img src="images/nanovna_fv2_case.jpg" width="360" alt="3D model of an orange and dark grey case with a handle on each side, holding a NanoVNA-F V2"></a><br>
+                📡 <a target="_blank" href="https://github.com/goncah/nanovna_fv2_case"><b>NanoVNA-F V2 Field Case</b></a><br>
+                A sturdy 3D-printed case with two handles and UHF sockets that keep cable strain off the antenna analyzer.
+            </td>
+        </tr>
+        <tr>
+            <td width="50%" align="center" valign="top">
+                <a target="_blank" href="https://github.com/goncah/callsign"><img src="images/callsign.jpg" width="360" alt="Printed black sign with an antenna, a radio, the callsign CT7BUW and a line of Morse code in raised white"></a><br>
+                🪧 <a target="_blank" href="https://github.com/goncah/callsign"><b>Callsign Desk Sign</b></a><br>
+                A 3D-printed desk sign with your callsign in large letters and in Morse code. Change one word and the whole sign follows.
+            </td>
+        </tr>
+    </table>
 </div>
 
 <div align="center">
